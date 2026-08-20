@@ -375,7 +375,7 @@ It does not claim:
 - Professional incident-response experience
 - Professional threat-hunting experience
 - Real security clearance
-- Fake security credentials
+- Fictional credentials
 - Invented employers or achievements
 
 Simulated dashboard and terminal content is clearly identified as illustrative.
@@ -391,8 +391,8 @@ portfolio/
 ├── index.html
 ├── public/
 │   ├── certificates/
-│   │   ├── Real certificate images
-│   │   └── Real certificate PDFs
+│   │   ├── Certificate images
+│   │   └── Certificate documents
 │   ├── images/
 │   ├── resume/
 │   │   └── Grishank-Dubey-Resume.pdf
