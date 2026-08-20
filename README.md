@@ -154,7 +154,7 @@ The matrix is designed to communicate practical learning areas without implying 
 
 ### 🏆 Digital Evidence Vault
 
-The portfolio currently presents 6 credentials.
+The portfolio currently presents 6 credentials, including one professional certification and five learning credentials.
 
 They are separated into appropriate categories rather than presenting every learning completion as an industry certification.
 
